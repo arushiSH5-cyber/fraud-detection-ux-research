@@ -21,7 +21,7 @@ Tools Used
 Python · Pandas · Matplotlib · Notion · GitHub
 
 Links
-- 📄 Full Research: [[Notion link - coming soon]](https://app.notion.com/p/Project-2-Fraud-Detection-UX-Research-39133c62b70b80fc8dfef042e2571dbb)
+- 📄 Full Research: (https://app.notion.com/p/Project-2-Fraud-Detection-UX-Research-39133c62b70b80fc8dfef042e2571dbb)
 - 📊 Data: Credit Card Fraud Dataset (Kaggle, 284k transactions)
 
 Skills Demonstrated
